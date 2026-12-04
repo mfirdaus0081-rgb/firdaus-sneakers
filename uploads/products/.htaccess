@@ -1,0 +1,9 @@
+<FilesMatch "\.(php|phtml|php3|php4|php5|phar)$">
+	<IfModule authz_core_module>
+		Require all denied
+	</IfModule>
+	<IfModule !authz_core_module>
+		Order allow,deny
+		Deny from all
+	</IfModule>
+</FilesMatch>
